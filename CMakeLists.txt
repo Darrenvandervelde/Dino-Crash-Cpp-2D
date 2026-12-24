@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(DinoCrash LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(raylib 5.0 REQUIRED)
+add_executable(DinoCrash src/main.cpp src/Game.cpp)
+target_link_libraries(DinoCrash PRIVATE raylib)
